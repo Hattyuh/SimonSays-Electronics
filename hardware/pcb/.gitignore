@@ -1,0 +1,15 @@
+# Local history and backups
+.history/
+*-backups/
+*.bak
+*.broken
+*.bck
+*.kicad_sch-bak
+*.kicad_sch-bak
+
+# Local settings
+*.kicad_prl
+
+# Temporary files
+*.lck
+fp-info-cache
