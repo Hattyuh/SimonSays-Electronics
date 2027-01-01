@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "MT3608_Module"
+		(property "Value" "MT3608_Boost_Converter_Module"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91,7 +91,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin passive line
 				(at -6.35 -59.69 0)
 				(length 2.54)
 				(name "OUT-"
@@ -109,7 +109,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at 11.43 -55.88 180)
 				(length 2.54)
 				(name "VIN+"
@@ -127,7 +127,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at 11.43 -59.69 180)
 				(length 2.54)
 				(name "VIN-"
@@ -164,7 +164,7 @@
 				)
 			)
 		)
-		(property "Value" "TP4056_Module"
+		(property "Value" "TP4056_Charging_Module_With_Protection_Module"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
